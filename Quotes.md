@@ -19,6 +19,7 @@
 - Math, stats, physics, and engineering are all very in-demand
 - [MathStats](https://online.stat.psu.edu/stat415/) is one of the best subjects to study.
 - [Probability Theory](https://online.stat.psu.edu/stat414/) and [MathStats](https://online.stat.psu.edu/stat415/) are the foundations for all things data and engineering.
+- The world has become globalized and math is starting to fuse into everything.
 - Theory or practical trades are good to study nowadays.
 - There's so many cool new applied math topics being created.
 - That's why so many new niche topics in STEM are being created.
