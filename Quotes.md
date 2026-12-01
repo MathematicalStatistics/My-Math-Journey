@@ -16,6 +16,7 @@
   - You can check to see if people update their info based on the hyperlinks you send.   
 - Life is more of a numbers game than ever (that's why stats is important)
 - Math is starting to fuse with so many other subjects, making more interdisciplinary subjects.
+- Math is the universal language.
 - Math, stats, physics, and engineering are all very in-demand
 - [MathStats](https://online.stat.psu.edu/stat415/) is one of the best subjects to study.
 - [Probability Theory](https://online.stat.psu.edu/stat414/) and [MathStats](https://online.stat.psu.edu/stat415/) are the foundations for all things data and engineering.
